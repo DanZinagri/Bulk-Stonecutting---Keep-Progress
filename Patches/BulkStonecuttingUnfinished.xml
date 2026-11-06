@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Bulk Stonecutting's x3, x5 and x10 abstract bases. Every recipe with a fixed product inherits
+       from these, including Bulk Stonecutting's other-stone patches and Clay Bulk Stonecutting.
+       Its "any stone" recipes use vanilla's MakeStoneBlocksBase and are left out on purpose: they have
+       no fixed product, and UnfinishedThing's label reads products[0]. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef[@Name="MakeStoneBlocksBulkBase" or @Name="MakeStoneBlocksBulkBase5" or @Name="MakeStoneBlocksBulkBase10"]</xpath>
+    <value>
+      <unfinishedThingDef>BSCKP_UnfinishedStoneBlocks</unfinishedThingDef>
+    </value>
+  </Operation>
+
+</Patch>

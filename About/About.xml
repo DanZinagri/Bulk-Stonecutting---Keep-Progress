@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Bulk Stonecutting - Keep Progress</name>
+	<author>DanZinagri</author>
+	<packageId>DanZinagri.BulkStonecuttingKeepProgress</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Interrupted bulk stonecutting keeps its progress.</description>
+	<modDependencies>
+		<li>
+			<packageId>Hol.BSC</packageId>
+			<displayName>Bulk Stonecutting (Forked)</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2594241153</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Hol.BSC</li>
+		<li>DanZinagri.ClayBulkStonecutting</li>
+	</loadAfter>
+</ModMetaData>

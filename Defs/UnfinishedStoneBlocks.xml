@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- UnfinishedBase already uses the unfinished sculpture texture. Chunks are not stuff, so the
+       stuff categories are cleared. Deterioration and flammability are 0 so an outdoor table can't
+       destroy up to 10 held chunks. -->
+  <ThingDef ParentName="UnfinishedBase">
+    <defName>BSCKP_UnfinishedStoneBlocks</defName>
+    <label>unfinished stone blocks</label>
+    <description>Stone chunks partway through being cut into blocks.</description>
+    <statBases>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Flammability>0</Flammability>
+    </statBases>
+    <stuffCategories Inherit="false" />
+  </ThingDef>
+
+</Defs>
